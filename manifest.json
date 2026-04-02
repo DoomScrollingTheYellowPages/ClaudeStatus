@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Claude Limits Status",
+  "version": "1.0",
+  "description": "Shows whether you are in Claude's reduced token limits window (Mon–Fri 13:00–19:00 UTC).",
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Claude Limits Status"
+  },
+  "permissions": ["alarms"]
+}
